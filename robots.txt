@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://r1homesafetysolutions.com/sitemap.xml
+Sitemap: https://www.r1homesafetysolutions.in/sitemap.xml
